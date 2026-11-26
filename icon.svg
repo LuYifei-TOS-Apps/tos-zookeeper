@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Apache ZooKeeper">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#653f23"/>
+  <path d="M128 77v52m0 0H72v36m56-36h56v36" fill="none" stroke="#f9d49a" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
+  <circle cx="128" cy="69" r="18" fill="#fff0c1"/>
+  <circle cx="72" cy="178" r="17" fill="#ebad73"/>
+  <circle cx="184" cy="178" r="17" fill="#ebad73"/>
+</svg>
