@@ -1,7 +1,7 @@
 {
   "id": "zookeeper",
-  "recipe": "zookeeper-v1",
-  "version": "3.9.7.1",
+  "recipe": "zookeeper-v2",
+  "version": "3.9.7.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-zookeeper#readme",
   "official": "https://zookeeper.apache.org/",
@@ -13,21 +13,21 @@
       "auth": "Apache Software Foundation",
       "descript": "Coordinate applications using a single-node ZooKeeper service with mutual TLS.",
       "important": "Configure the generated client certificate before connecting on port 19215.",
-      "release_note": "Initial TOS package based on Apache ZooKeeper 3.9.7."
+      "release_note": "Run first-start initialization and the application as non-root users."
     },
     "zh-cn": {
       "name": "Apache ZooKeeper",
       "auth": "Apache 软件基金会",
       "descript": "通过使用双向 TLS 的单节点 ZooKeeper 服务协调应用。",
       "important": "配置生成的客户端证书后，使用 ZooKeeper 客户端连接 19215 端口。",
-      "release_note": "基于 Apache ZooKeeper 3.9.7 的首个 TOS 版本。"
+      "release_note": "首次初始化和应用服务均以非 root 用户运行。"
     },
     "zh-hk": {
       "name": "Apache ZooKeeper",
       "auth": "Apache 軟件基金會",
       "descript": "透過使用雙向 TLS 的單節點 ZooKeeper 服務協調應用程式。",
       "important": "設定產生的用戶端憑證後，使用 ZooKeeper 用戶端連接 19215 連接埠。",
-      "release_note": "以 Apache ZooKeeper 3.9.7 為基礎的首個 TOS 版本。"
+      "release_note": "首次初始化和應用服務均以非 root 使用者執行。"
     }
   }
 }
